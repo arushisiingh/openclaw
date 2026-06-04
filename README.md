@@ -301,6 +301,36 @@ by Peter Steinberger and the community.
 - [steipete.me](https://steipete.me)
 - [@openclaw](https://x.com/openclaw)
 
+  
+## Troubleshooting
+
+### ENOSPC: no space left on device
+
+If you encounter an error similar to:
+
+```bash
+ENOSPC: no space left on device
+```
+
+This error usually occurs when the system has run out of available disk space.
+
+Check available disk space:
+
+```bash
+df -h
+```
+
+Common fixes:
+
+- Remove unused files and downloads
+- Empty the system trash/recycle bin
+- Clean unused Docker images and containers
+- Remove old log files and temporary files
+- Free up space in the OpenClaw workspace if it has grown significantly
+
+After freeing disk space, restart OpenClaw and try again.
+  ```
+
 ## Community
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines, maintainers, and how to submit PRs.
